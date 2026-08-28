@@ -8,8 +8,10 @@ Building sovereign, local-first software and agentic ecosystems.
 
 ---
 
-### 💖 Sponsor & Support
+## Sponsor
 
-Support ongoing open-source development, infrastructure, and protocol research:
-
-👉 **[Sponsor on Kylrix](https://www.kylrix.space/sponsor)** — Instant Lightning Zaps, Multi-chain Crypto (BlockBee), and on-profile Sovereign Badges.
+<p align="center">
+  <a href="https://www.kylrix.space/sponsor" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
+  </a>
+</p>
